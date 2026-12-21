@@ -1,6 +1,6 @@
 # IDEXA360
 
-A responsive static site with Azure Functions for campaign redirects and contact delivery. [View the GitHub Pages preview](https://robertjackson-engage.github.io/idexa360-preview/). Only the built site is published from gh-pages. See [REVIEW.md](REVIEW.md) for catalog sources and items to confirm before launch.
+A responsive static site with Azure Functions for campaign redirects and contact delivery. [View the GitHub Pages preview](https://jotaulakh.github.io/idexa360/). GitHub Pages deploys the built preview from the `main` branch. See [REVIEW.md](REVIEW.md) for catalog sources and items to confirm before launch.
 
 ## Production
 

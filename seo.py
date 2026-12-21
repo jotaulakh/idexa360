@@ -1,8 +1,9 @@
 """Metadata shared by preview and Azure. Canonicals always use the public domain."""
 from html import escape
 import json
+import os
 
-SITE = "https://idexa360.com/"
+SITE = os.environ.get("IDEXA_SITE_URL", "https://idexa360.com/").rstrip("/") + "/"
 TITLES = {
     "": "Online Care for Weight Loss, Strength and Healthy Aging",
     "weight-loss": "Weight Loss and GLP-1 Treatment Options",
