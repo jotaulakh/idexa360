@@ -1,0 +1,10 @@
+#cookie-settings{font-size:inherit;text-decoration:underline;text-underline-offset:.22em}
+.choices{position:fixed;z-index:12;bottom:16px;left:50%;transform:translateX(-50%);width:min(880px,100% - 32px);display:flex;align-items:center;gap:24px;color:var(--pine);background:white;padding:22px 26px;border:1px solid var(--line);border-radius:18px;box-shadow:0 6px 44px #061e1433;font-size:16px;max-height:75vh;overflow:auto}
+.choices strong{font-size:1.15em;letter-spacing:-.02em}
+.choices p{font-size:.92em;color:var(--quiet);margin:.35em 0}
+.choices-options,.choices-actions{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.choices-actions{flex:none;flex-direction:column;gap:8px}
+.choices-actions .line{min-height:40px;border:none;text-decoration:underline}
+.choices label{display:flex;align-items:center;gap:7px;min-height:40px;cursor:pointer}
+.choices input{width:18px;height:18px;margin:0;accent-color:var(--pine)}
+@media(max-width:700px){.choices{bottom:8px;padding:16px;display:block;width:calc(100% - 16px);font-size:15px}.choices-actions{flex-direction:row;gap:15px;margin-top:.5em}.choices-actions .btn{padding:.7em 1em}}
