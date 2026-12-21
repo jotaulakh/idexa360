@@ -1,0 +1,14 @@
+<form id="contact" action="/api/contact" method="post" aria-labelledby="write-title">
+  <h2 id="write-title">Send us a message</h2>
+  <p id="safety">For general questions only. Please keep medical details out of this form.</p>
+  <div class="pair">
+    <label>Your name<input required autocomplete="name" name="your-name" maxlength="400"></label>
+    <label>Your email<input required autocomplete="email" type="email" name="your-email" maxlength="400"></label>
+  </div>
+  <label>Subject<input required name="your-subject" maxlength="400"></label>
+  <label>Message <span>(optional)</span><textarea name="your-message" rows="5" maxlength="2000" aria-describedby="safety"></textarea></label>
+  <label hidden>Leave empty<input name="website" tabindex="-1" autocomplete="off"></label>
+  <button class="btn" type="submit" disabled>Send message <span aria-hidden="true">↗</span></button>
+  <p role="status" tabindex="-1"></p>
+  <noscript>Enable JavaScript to use the form, or contact us by phone or email.</noscript>
+</form>
